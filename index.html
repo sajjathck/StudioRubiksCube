@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Rubik's Cube | Precision Spectrum</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #000000;
+            --bg: #ffffff;
+            --secondary-bg: #f9f9f9;
+            --text-dim: #555555;
+            --border: #e0e0e0;
+            --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg);
+            color: var(--primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Utility Classes */
+        .container { width: 90%; max-width: 1200px; margin: 0 auto; }
+        .section-padding { padding: 100px 0; }
+        .flex { display: flex; align-items: center; justify-content: space-between; }
+        .uppercase { text-transform: uppercase; letter-spacing: 2px; }
+
+        /* Navigation */
+        nav {
+            padding: 25px 0;
+            position: sticky;
+            top: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .logo { font-weight: 700; font-size: 1.2rem; }
+        .nav-links a {
+            text-decoration: none;
+            color: var(--primary);
+            margin-left: 30px;
+            font-size: 0.8rem;
+            font-weight: 400;
+            transition: var(--transition);
+        }
+        .nav-links a:hover { opacity: 0.5; }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .hero-content h1 {
+            font-size: clamp(2.5rem, 8vw, 5rem);
+            line-height: 1.1;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .hero-subtext {
+            font-size: 1rem;
+            color: var(--text-dim);
+            max-width: 500px;
+        }
+
+        /* Performance Metrics */
+        .metrics {
+            background: var(--primary);
+            color: white;
+            padding: 60px 0;
+        }
+
+        .metric-item h2 { font-size: 3rem; margin-bottom: 5px; }
+        .metric-item p { font-size: 0.7rem; opacity: 0.7; }
+
+        /* Projects Grid */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .project-card {
+            position: relative;
+            overflow: hidden;
+            background: var(--secondary-bg);
+            aspect-ratio: 4/5;
+            cursor: pointer;
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(100%);
+            transition: var(--transition);
+        }
+
+        .project-card:hover img {
+            filter: grayscale(0%);
+            transform: scale(1.05);
+        }
+
+        .project-info {
+            padding: 20px 0;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: var(--secondary-bg);
+        }
+
+        .contact-flex {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 100px;
+        }
+
+        .contact-info div { margin-bottom: 30px; }
+        .contact-info h4 { font-size: 0.8rem; margin-bottom: 10px; color: var(--text-dim); }
+
+        input, textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: 1px solid var(--border);
+            background: transparent;
+            font-family: inherit;
+        }
+
+        button {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            cursor: pointer;
+            font-family: inherit;
+            transition: var(--transition);
+        }
+
+        button:hover { opacity: 0.8; }
+
+        footer {
+            padding: 40px 0;
+            border-top: 1px solid var(--border);
+            font-size: 0.7rem;
+            color: var(--text-dim);
+        }
+
+        @media (max-width: 768px) {
+            .contact-flex { grid-template-columns: 1fr; gap: 50px; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container flex">
+            <div class="logo uppercase">Studio Rubik's Cube</div>
+            <div class="nav-links uppercase">
+                <a href="#projects">Work</a>
+                <a href="#about">Philosophy</a>
+                <a href="#contact">Initiate Inquiry</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="uppercase">Defining the <br>Precision Spectrum.</h1>
+                <p class="hero-subtext">Multidisciplinary architectural and engineering excellence based in Kozhikode.</p>
+            </div>
+        </div>
+    </header>
+
+    <section class="metrics">
+        <div class="container flex">
+            <div class="metric-item">
+                <h2 class="uppercase">120+</h2>
+                <p class="uppercase">Projects Completed</p>
+            </div>
+            <div class="metric-item">
+                <h2 class="uppercase">15k+</h2>
+                <p class="uppercase">Sq. Ft. Designed</p>
+            </div>
+            <div class="metric-item">
+                <h2 class="uppercase">02+</h2>
+                <p class="uppercase">Decades of Rigour</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section-padding">
+        <div class="container">
+            <h3 class="uppercase" style="margin-bottom: 40px;">Selected Works</h3>
+            <div class="project-grid">
+                <div class="project-card-wrapper">
+                    <div class="project-card">
+                        <div style="background: #eee; width:100%; height:100%;"></div>
+                    </div>
+                    <div class="project-info">
+                        <h4 class="uppercase">Residential Minimal</h4>
+                        <p style="font-size: 0.8rem; color: var(--text-dim);">Structural Engineering & Design</p>
+                    </div>
+                </div>
+                <div class="project-card-wrapper">
+                    <div class="project-card">
+                        <div style="background: #ddd; width:100%; height:100%;"></div>
+                    </div>
+                    <div class="project-info">
+                        <h4 class="uppercase">Commercial Hub</h4>
+                        <p style="font-size: 0.8rem; color: var(--text-dim);">Architectural Planning</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding contact">
+        <div class="container">
+            <div class="contact-flex">
+                <div class="contact-info">
+                    <h3 class="uppercase" style="margin-bottom: 40px;">Let's Build.</h3>
+                    <div>
+                        <h4 class="uppercase">Location</h4>
+                        <p>Rose Complex, Ramanattukara,<br>Kozhikode, Kerala</p>
+                    </div>
+                    <div>
+                        <h4 class="uppercase">Lead Engineer</h4>
+                        <p>Muhammed Anfas KP<br>+91 9061554403</p>
+                    </div>
+                    <div>
+                        <h4 class="uppercase">Lead Architect</h4>
+                        <p>Abhin MT<br>+91 9747730532</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <input type="text" placeholder="NAME" required>
+                        <input type="email" placeholder="EMAIL" required>
+                        <textarea rows="5" placeholder="PROJECT BRIEF"></textarea>
+                        <button type="submit" class="uppercase">Initiate Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container flex">
+            <p>© 2024 Studio Rubik's Cube. All Rights Reserved.</p>
+            <p class="uppercase">Precision / Integrity / Modernity</p>
+        </div>
+    </footer>
+
+</body>
+</html>
