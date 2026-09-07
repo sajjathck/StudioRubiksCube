@@ -754,7 +754,7 @@
   }
   @media (min-width: 768px) {
     .projects-grid {
-      grid-template-columns: repeat(6, 1fr);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     .project-item:nth-child(1) { grid-column: span 7; grid-row: span 2; }
     .project-item:nth-child(2) { grid-column: span 5; }
@@ -763,6 +763,9 @@
     .project-item:nth-child(5) { grid-column: span 4; }
     .project-item:nth-child(6) { grid-column: span 4; }
   }
+
+  .project-photo { align-self: start; }
+  .project-photo img { width: 100%; height: auto; display: block; }
 
   .project-placeholder {
     width: 100%;
@@ -1356,7 +1359,12 @@
 
     <div class="about-image-stack reveal reveal-delay-2">
       <div class="img-card">
-        <img src="images/studio-residence.jpeg" alt="Contemporary residence with timber rooflines, lush greenery, and a landscaped entrance" width="1536" height="705" loading="lazy" decoding="async" style="height:auto;">
+        <div class="img-card-placeholder">
+          <div class="img-card-placeholder-inner">
+            <div class="placeholder-icon">⬡</div>
+            <div class="placeholder-text">Studio photograph</div>
+          </div>
+        </div>
       </div>
       <div class="img-float">
         <div class="img-float-placeholder">
@@ -1424,36 +1432,14 @@
   </div>
 
   <div class="projects-grid reveal">
-    <!-- Project 1 - Large -->
-    <div class="project-item">
-      <div class="project-placeholder">
-        <div class="project-bg"></div>
-        <div class="project-center-label">
-          <div class="project-center-icon">⬡</div>
-          <div class="project-center-text">Project photograph</div>
-        </div>
-        <div class="project-overlay"></div>
-        <div class="project-info">
-          <div class="project-location">Kozhikode · Residential</div>
-          <div class="project-name">Ramanattukara Residence</div>
-        </div>
-      </div>
+    <!-- Project 1 -->
+    <div class="project-item project-photo">
+      <img src="images/studio-residence.jpeg" alt="Contemporary residence with timber rooflines, cascading greenery, and a landscaped entrance" width="1536" height="705" loading="lazy" decoding="async">
     </div>
 
     <!-- Project 2 -->
-    <div class="project-item">
-      <div class="project-placeholder">
-        <div class="project-bg"></div>
-        <div class="project-center-label">
-          <div class="project-center-icon">⬡</div>
-          <div class="project-center-text">Project photograph</div>
-        </div>
-        <div class="project-overlay"></div>
-        <div class="project-info">
-          <div class="project-location">Malappuram · Commercial</div>
-          <div class="project-name">Courtyard Office</div>
-        </div>
-      </div>
+    <div class="project-item project-photo">
+      <img src="images/residence-timber-facade.jpeg" alt="Contemporary residence with a timber facade, stone walls, and a covered carport surrounded by tropical greenery" width="1020" height="1280" loading="lazy" decoding="async">
     </div>
 
     <!-- Project 3 -->
